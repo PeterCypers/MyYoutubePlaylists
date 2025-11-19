@@ -1,10 +1,6 @@
 # Youtube Playlists Project
 
-uses React + Vite
-
-## step-by-step
-
-Got it! Here’s a direct copy-paste `.md` version using headers and code blocks, keeping your notes intact exactly as you wrote them:
+uses React + Vite + Tailwind & Deployed on GH-pages
 
 # Setup:
 
@@ -242,6 +238,3 @@ yarn deploy
 | **`postbuild`** | `yarn postbuild` | Runs automatically **after `build`**, executes the script `scripts/copy-index-to-404.js` to copy `index.html → 404.html`. | Ensures **SPA routing works on GitHub Pages**, so refreshing nested routes doesn’t break the app.                 |
 | **`deploy`**    | `yarn deploy`    | Runs `gh-pages -d dist`, pushes the `dist/` folder to the `gh-pages` branch on GitHub.                                    | Use this **when you are ready to publish your app**. Automates deploying your production build to GitHub Pages.   |
 
-
-
-(todo:)check if/how hotmodule replacement, at the moment I have to constantly "yarn dev" with every code-change
