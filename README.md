@@ -202,6 +202,8 @@ yarn deploy
 * Branch: gh-pages
 * Folder: /
 
+With this setup you can still commit code normally, the deployment to GH-pages now only happens when executing "yarn deploy"
+
 # **Recommended workflow**
 
 1. While coding:
